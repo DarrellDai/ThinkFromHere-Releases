@@ -1,6 +1,10 @@
 import base64
 import hashlib
-import io
+import concurrent.futures
+import shutil
+import tempfile
+import time
+import urllib.error
 import json
 import os
 import re
@@ -19,27 +23,46 @@ packages = {f'ThinkFromHere-{version}-{suffix}' for suffix in suffixes}
 expected = packages | {name + '.sha256' for name in packages}
 destination = Path('release')
 destination.mkdir()
-for artifact in json.loads(os.environ['RELEASE_ARTIFACTS']):
+
+
+def collect(artifact):
     url = artifact['url']
     print('::add-mask::' + url, flush=True)
     parsed = urllib.parse.urlparse(url)
     if parsed.scheme != 'https' or not parsed.hostname or not parsed.hostname.endswith(('.blob.core.windows.net', '.actions.githubusercontent.com')):
         raise ValueError('Unexpected artifact host')
-    archive = urllib.request.urlopen(url, timeout=180).read()
-    digest = 'sha256:' + hashlib.sha256(archive).hexdigest()
-    if digest != artifact['digest']:
-        raise ValueError('Artifact SHA-256 mismatch: ' + artifact['name'])
-    with zipfile.ZipFile(io.BytesIO(archive)) as bundle:
-        for member in bundle.infolist():
-            if member.is_dir():
-                continue
-            name = member.filename
-            if name not in expected or (destination / name).exists():
-                raise ValueError('Unexpected or duplicate artifact member: ' + name)
-            with bundle.open(member) as source, (destination / name).open('wb') as output:
-                import shutil
-                shutil.copyfileobj(source, output)
+    with tempfile.TemporaryFile() as archive:
+        for attempt in range(6):
+            try:
+                with urllib.request.urlopen(url, timeout=180) as response:
+                    shutil.copyfileobj(response, archive, 1024 * 1024)
+                break
+            except urllib.error.HTTPError as error:
+                if error.code not in (429, 500, 502, 503, 504) or attempt == 5:
+                    raise
+                print(f"Retrying {artifact['name']} after HTTP {error.code}", flush=True)
+                time.sleep(min(60, 5 * 2**attempt))
+                archive.seek(0)
+                archive.truncate()
+        archive.seek(0)
+        if 'sha256:' + hashlib.file_digest(archive, 'sha256').hexdigest() != artifact['digest']:
+            raise ValueError('Artifact SHA-256 mismatch: ' + artifact['name'])
+        archive.seek(0)
+        with zipfile.ZipFile(archive) as bundle:
+            for member in bundle.infolist():
+                if member.is_dir():
+                    continue
+                name = member.filename
+                if name not in expected:
+                    raise ValueError('Unexpected artifact member: ' + name)
+                with bundle.open(member) as source, (destination / name).open('xb') as output:
+                    shutil.copyfileobj(source, output)
     print('Verified artifact: ' + artifact['name'], flush=True)
+
+
+with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
+    list(pool.map(collect, json.loads(os.environ['RELEASE_ARTIFACTS'])))
+
 if {p.name for p in destination.iterdir() if not p.name.endswith('.sha256')} != packages:
     raise ValueError('Incomplete platform set')
 for name in sorted(packages):
