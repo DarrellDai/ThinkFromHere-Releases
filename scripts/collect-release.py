@@ -1,3 +1,4 @@
+import base64
 import hashlib
 import io
 import json
@@ -50,3 +51,13 @@ for name in sorted(packages):
             raise ValueError('Package checksum mismatch: ' + name)
     checksum.write_text(f'{digest}  {name}\n')
     print(f'{digest}  {name}', flush=True)
+
+# The mirror uploader needs content-bound PUT signatures. Compute the signing
+# metadata on the runner where the verified release bytes are already present.
+mirror_files = []
+for file in sorted(destination.iterdir()):
+    with file.open('rb') as source:
+        md5 = hashlib.file_digest(source, 'md5').digest()
+    mirror_files.append({'name': file.name, 'size': file.stat().st_size,
+                         'md5': base64.b64encode(md5).decode('ascii')})
+print('Mirror signing metadata ' + json.dumps(mirror_files, separators=(',', ':')))
