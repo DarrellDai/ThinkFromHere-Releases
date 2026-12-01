@@ -7,4 +7,4 @@
 
 桌面安装包支持 Windows x64、macOS Intel / Apple Silicon 和 Linux x64 / ARM64。Android 提供签名 APK，iOS 提供 ARM64 模拟器包。下载时可用同名 SHA-256 文件校验安装包。
 
-Source revision: 699b350f7eda2082876f15466a3c18163a16ea30
+Source revision: 0de6a9128e1069dc5692139853f8669883198c9b
