@@ -1,8 +1,12 @@
 # ThinkFromHere Downloads
 
-桌面版 **0.5.3** · Android **0.5.3 (504)** · iOS **0.5.3 模拟器测试包**
+桌面版 **0.5.12** · Android **0.5.12 (514)** · iOS **0.5.12 模拟器包 (518)**
 
-## 本次更新（0.5.3）
+## 本次更新（0.5.12）
+
+桌面端在后台校验历史附件，优先重试到期的校验任务。远程任务支持恢复丢失的接单回执。
+
+## 历史更新（0.5.3）
 
 - 修复电脑后台窗口通知积压，改进手机多账号同步和下载处理。
 - 改进模型选择、名称与费用倍率显示，以及手机布局和 Markdown 阅读体验。
@@ -152,10 +156,10 @@
 
 ## 下载与升级
 
-[打开下载页](https://www.thinkfromhere.ai/downloads/) · [v0.4.0 发布页](https://github.com/DarrellDai/ThinkFromHere-Releases/releases/tag/v0.4.0)
+[打开下载页](https://www.thinkfromhere.ai/downloads/) · [v0.5.12 发布页](https://github.com/DarrellDai/ThinkFromHere-Releases/releases/tag/v0.5.12)
 
-- Windows x64、macOS universal、Linux x64、Android：下载对应安装包及同名 SHA-256 校验文件。
-- Android 使用固定 Release 签名和 versionCode 313，可覆盖升级同签名正式版；开发版独立安装。
+- Windows x64、macOS Intel / Apple Silicon、Linux x64 / ARM64、Android：下载对应安装包及同名 SHA-256 校验文件。
+- Android 使用固定 Release 签名和 versionCode 514，可覆盖升级同签名正式版；开发版独立安装。
 - iOS ZIP 仅用于 macOS 的 iOS Simulator，不能安装到 iPhone 或 iPad 真机。
 
 ## 上次更新（Desktop 0.1.52 / Mobile 0.1.44）
