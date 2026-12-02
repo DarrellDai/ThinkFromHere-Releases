@@ -1,10 +1,9 @@
-## ThinkFromHere 0.5.12
+## ThinkFromHere 0.5.13
 
-- 桌面端在后台校验本地已有的历史附件。即使有大文件等待校验，新的对话记录也能继续推送。
-- 附件校验暂时失败时，侧栏会显示待校验数量。到期的重试会优先排队，桌面端忙于推送时也会安排复验。
-- 改进远程任务接单。电脑接单后遇到网络中断时，可以用同一请求标识找回任务，避免重复执行。
-- 修复首次发送可能重复创建画布的问题，并改进生成图片预览和语音取消。
+在已有的 Codex 或 Claude Code 画布中，选中已完成或已停止的卡片，点击「切换执行设备」，选择电脑和工作目录，再发送下一条消息。子卡片留在原分支，后续消息继续交给新电脑。新设备可接续可见对话历史，项目文件需已在目标工作目录中就绪。
 
-桌面安装包支持 Windows x64、macOS Intel / Apple Silicon 和 Linux x64 / ARM64。Android 提供签名 APK，iOS 提供 ARM64 模拟器包。下载时可用同名 SHA-256 文件校验安装包。
+香港中转已支持可恢复的任务领取和待发送指令撤回。客户端和执行电脑都请更新到本版。
 
-Source revision: 0de6a9128e1069dc5692139853f8669883198c9b
+提供 Windows x64、macOS Intel / Apple Silicon、Linux x64 / ARM64 安装包、Android 签名 APK 和 iOS ARM64 模拟器包。每个文件均附 SHA-256 校验值。
+
+Source revision: bcb6e4dda404e93b4fae81d78c4c5ff5b8a1feca
