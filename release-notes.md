@@ -8,4 +8,4 @@
 
 提供 Windows x64、macOS Intel / Apple Silicon、Linux x64 / ARM64 安装包、Android 签名 APK 和 iOS ARM64 模拟器包。iOS 包仅用于模拟器，不是真机安装包。每个文件均附 SHA-256 校验值。
 
-Source revision: 0617282cbcbd7bf1decc78b873ce291a06521934
+Source revision: ede3a33c2e680b40de6485e15198b4f66b395059
