@@ -217,6 +217,8 @@
         text-decoration: none;
       }
       .checksum-link:hover { color: #cffafe; text-decoration: underline; }
+      .mac-links { display: flex; justify-content: center; flex-wrap: wrap; gap: 6px 12px; }
+      .mac-links a { color: #a9dcec; font-size: 11px; }
       @media (prefers-reduced-motion: reduce) {
         .platform-card, .architecture-select, .download { transition: none; }
       }
@@ -398,17 +400,15 @@
               <p class="platform-description">Intel · x64 · DMG</p>
               <a
                 class="download"
-                href="https://www.thinkfromhere.ai/releases/download/v0.5.16/ThinkFromHere-0.5.16-macos-x64.dmg"
+                href="https://www.thinkfromhere.ai/downloads/mac/v0.5.16/ThinkFromHere-0.5.16-macos-x64.dmg"
                 download="ThinkFromHere-0.5.16-macos-x64.dmg"
               >
                 下载 DMG
               </a>
-              <a
-                class="checksum-link"
-                href="https://www.thinkfromhere.ai/releases/download/v0.5.16/ThinkFromHere-0.5.16-macos-x64.dmg.sha256"
-              >
-                SHA-256 校验文件
-              </a>
+              <div class="checksum-link mac-links">
+                <a class="alternate" href="https://www.thinkfromhere.ai/releases/download/v0.5.16/ThinkFromHere-0.5.16-macos-x64.dmg">备用下载</a>
+                <a class="mac-checksum" href="https://www.thinkfromhere.ai/downloads/mac/v0.5.16/ThinkFromHere-0.5.16-macos-x64.dmg.sha256">SHA-256 校验文件</a>
+              </div>
             </div>
           </article>
 
@@ -584,10 +584,19 @@
           const initial = fallback[platform];
           if (!asset && !initial) return;
           const download = card.querySelector(".download");
-          const checksum = card.querySelector(".checksum-link");
+          const alternate = card.querySelector(".alternate");
+          const checksum = card.querySelector(".mac-checksum") || card.querySelector(".checksum-link");
           const checksumAsset = asset && assets.find(candidate => candidate.name === `${asset.name}.sha256`);
-          const url = asset ? asset.browser_download_url : initial.url;
-          const checksumUrl = asset ? checksumAsset?.browser_download_url : initial.checksum;
+          const direct = asset ? asset.browser_download_url : initial.url;
+          const directChecksum = asset ? checksumAsset?.browser_download_url : initial.checksum;
+          const website = link => "https://www.thinkfromhere.ai/downloads/mac/" + link.split("/").slice(-2).join("/");
+          const url = alternate && direct ? website(direct) : direct;
+          const checksumUrl = alternate && directChecksum ? website(directChecksum) : directChecksum;
+          if (alternate) {
+            alternate.hidden = !direct;
+            if (direct) alternate.href = direct;
+            else alternate.removeAttribute("href");
+          }
           download.removeAttribute("href");
           download.removeAttribute("download");
           if (url) {

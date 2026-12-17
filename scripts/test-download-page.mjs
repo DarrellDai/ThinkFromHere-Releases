@@ -14,6 +14,10 @@ function fixture(assets, fail = false) {
     const elements = Object.fromEntries(['.download', '.checksum-link', '.status', '.platform-description'].map(key => [key, {
       removeAttribute(name) { delete this[name] }, setAttribute(name, value) { this[name] = value }, hidden: true,
     }]))
+    if (platform === 'macos') {
+      elements['.alternate'] = {}
+      elements['.mac-checksum'] = elements['.checksum-link']
+    }
     elements['.architecture-select'] = { value: 'x64', addEventListener(event, handler) { this.change = handler } }
     return { dataset: { platform }, elements, querySelector: key => elements[key] }
   })
@@ -38,6 +42,10 @@ test('one card per system switches installer and checksum together in both direc
       assert.equal(card.elements['.checksum-link'].href, download.href + '.sha256')
       assert.equal(card.elements['.checksum-link'].hidden, false)
       assert.equal(card.elements['.status'].textContent, 'v1.2.3')
+      if (card.dataset.platform === 'macos') {
+        assert.ok(download.href.startsWith('https://www.thinkfromhere.ai/downloads/mac/'))
+        assert.equal(card.elements['.alternate'].href, download.href.replace('/downloads/mac/', '/releases/download/'))
+      }
     }
   }
 })
