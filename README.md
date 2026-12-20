@@ -1,8 +1,15 @@
 # ThinkFromHere Downloads
 
-桌面版 **0.5.12** · Android **0.5.12 (514)** · iOS **0.5.12 模拟器包 (518)**
+桌面版 **0.5.17** · Android **0.5.17 (524)** · iOS **0.5.17 模拟器包 (524)**
 
-## 本次更新（0.5.12）
+## 本次更新（0.5.17）
+
+- 在手机卡片里拖选长文时，靠近边缘会缓慢滚动，减少选区突然跨过多行的情况。只要文字仍选中，就可以点卡片顶部的「复制」。
+- 手机和电脑的代码块新增「复制代码」。点击即可单独复制该段代码，保留缩进和空行。
+- 切换卡片时保留各自的侧边对话和草稿。删除卡片后，动态列表和未读计数也会更新。
+- 优化桌面启动和远程状态读取。复制回复时会跳过上下文压缩提示。
+
+## 历史更新（0.5.12）
 
 桌面端在后台校验历史附件，优先重试到期的校验任务。远程任务支持恢复丢失的接单回执。
 
@@ -156,10 +163,10 @@
 
 ## 下载与升级
 
-[打开下载页](https://www.thinkfromhere.ai/downloads/) · [v0.5.12 发布页](https://github.com/DarrellDai/ThinkFromHere-Releases/releases/tag/v0.5.12)
+[打开下载页](https://www.thinkfromhere.ai/downloads/) · [v0.5.17 发布页](https://github.com/DarrellDai/ThinkFromHere-Releases/releases/tag/v0.5.17)
 
 - Windows x64、macOS Intel / Apple Silicon、Linux x64 / ARM64、Android：下载对应安装包及同名 SHA-256 校验文件。
-- Android 使用固定 Release 签名和 versionCode 514，可覆盖升级同签名正式版；开发版独立安装。
+- Android 使用固定 Release 签名和 versionCode 524，可覆盖升级同签名正式版；开发版独立安装。
 - iOS ZIP 仅用于 macOS 的 iOS Simulator，不能安装到 iPhone 或 iPad 真机。
 
 ## 上次更新（Desktop 0.1.52 / Mobile 0.1.44）
@@ -282,7 +289,7 @@ Release 中每个安装包均提供同名 `.sha256` 校验文件。
 Clients read `https://raw.githubusercontent.com/DarrellDai/ThinkFromHere-Releases/main/updates/latest.json`
 without GitHub API authentication. Installer downloads and SHA-256 sidecars remain on GitHub Releases.
 
-`Publish static update manifest` validates the latest stable release and publishes only after all six
+`Publish static update manifest` validates the latest stable release and publishes only after all nine
 installer formats and their checksum assets have finished uploading. It runs after `Publish verified
 installers`, on release publication/edit, every half hour, or through workflow dispatch. The explicit
 workflow call is required because releases created with `GITHUB_TOKEN` do not trigger other workflows.
