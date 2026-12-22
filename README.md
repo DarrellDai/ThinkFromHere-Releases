@@ -1,13 +1,13 @@
 # ThinkFromHere Downloads
 
-桌面版 **0.5.17** · Android **0.5.17 (524)** · iOS **0.5.17 模拟器包 (524)**
+桌面版 **0.5.18** · Android **0.5.18 (525)** · iOS **0.5.18 模拟器包 (525)**
 
-## 本次更新（0.5.17）
+## 本次更新（0.5.18）
 
-- 在手机卡片里拖选长文时，靠近边缘会缓慢滚动，减少选区突然跨过多行的情况。只要文字仍选中，就可以点卡片顶部的「复制」。
-- 手机和电脑的代码块新增「复制代码」。点击即可单独复制该段代码，保留缩进和空行。
-- 切换卡片时保留各自的侧边对话和草稿。删除卡片后，动态列表和未读计数也会更新。
-- 优化桌面启动和远程状态读取。复制回复时会跳过上下文压缩提示。
+- 修复桌面端后台同步的内存泄漏，解决长时间运行后可能因内存耗尽而闪退的问题。
+- Codex 在同一条回复中连续提出多道选择题时，可以在一个窗口里一起作答。
+- 改进远程发送体验。取消发送后恢复草稿和发送按钮，重试时可复用已上传的视频。
+- 加快慢速网络下的远程文件读取，修复手机上远程目录选择窗口超出屏幕的问题。
 
 ## 历史更新（0.5.12）
 
@@ -163,10 +163,10 @@
 
 ## 下载与升级
 
-[打开下载页](https://www.thinkfromhere.ai/downloads/) · [v0.5.17 发布页](https://github.com/DarrellDai/ThinkFromHere-Releases/releases/tag/v0.5.17)
+[打开下载页](https://www.thinkfromhere.ai/downloads/) · [v0.5.18 发布页](https://github.com/DarrellDai/ThinkFromHere-Releases/releases/tag/v0.5.18)
 
 - Windows x64、macOS Intel / Apple Silicon、Linux x64 / ARM64、Android：下载对应安装包及同名 SHA-256 校验文件。
-- Android 使用固定 Release 签名和 versionCode 524，可覆盖升级同签名正式版；开发版独立安装。
+- Android 使用固定 Release 签名和 versionCode 525，可覆盖升级同签名正式版；开发版独立安装。
 - iOS ZIP 仅用于 macOS 的 iOS Simulator，不能安装到 iPhone 或 iPad 真机。
 
 ## 上次更新（Desktop 0.1.52 / Mobile 0.1.44）
