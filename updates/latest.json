@@ -1,97 +1,97 @@
 {
   "schema_version": 1,
-  "tag_name": "v0.5.17",
-  "html_url": "https://github.com/DarrellDai/ThinkFromHere-Releases/releases/tag/v0.5.17",
+  "tag_name": "v0.5.18",
+  "html_url": "https://github.com/DarrellDai/ThinkFromHere-Releases/releases/tag/v0.5.18",
   "assets": [
     {
-      "name": "ThinkFromHere-0.5.17-android.apk",
-      "size": 27236504,
-      "browser_download_url": "https://github.com/DarrellDai/ThinkFromHere-Releases/releases/download/v0.5.17/ThinkFromHere-0.5.17-android.apk"
+      "name": "ThinkFromHere-0.5.18-android.apk",
+      "size": 27239960,
+      "browser_download_url": "https://github.com/DarrellDai/ThinkFromHere-Releases/releases/download/v0.5.18/ThinkFromHere-0.5.18-android.apk"
     },
     {
-      "name": "ThinkFromHere-0.5.17-android.apk.sha256",
+      "name": "ThinkFromHere-0.5.18-android.apk.sha256",
       "size": 99,
-      "browser_download_url": "https://github.com/DarrellDai/ThinkFromHere-Releases/releases/download/v0.5.17/ThinkFromHere-0.5.17-android.apk.sha256"
+      "browser_download_url": "https://github.com/DarrellDai/ThinkFromHere-Releases/releases/download/v0.5.18/ThinkFromHere-0.5.18-android.apk.sha256"
     },
     {
-      "name": "ThinkFromHere-0.5.17-ios-simulator.zip",
-      "size": 4851213,
-      "browser_download_url": "https://github.com/DarrellDai/ThinkFromHere-Releases/releases/download/v0.5.17/ThinkFromHere-0.5.17-ios-simulator.zip"
+      "name": "ThinkFromHere-0.5.18-ios-simulator.zip",
+      "size": 4854640,
+      "browser_download_url": "https://github.com/DarrellDai/ThinkFromHere-Releases/releases/download/v0.5.18/ThinkFromHere-0.5.18-ios-simulator.zip"
     },
     {
-      "name": "ThinkFromHere-0.5.17-ios-simulator.zip.sha256",
+      "name": "ThinkFromHere-0.5.18-ios-simulator.zip.sha256",
       "size": 105,
-      "browser_download_url": "https://github.com/DarrellDai/ThinkFromHere-Releases/releases/download/v0.5.17/ThinkFromHere-0.5.17-ios-simulator.zip.sha256"
+      "browser_download_url": "https://github.com/DarrellDai/ThinkFromHere-Releases/releases/download/v0.5.18/ThinkFromHere-0.5.18-ios-simulator.zip.sha256"
     },
     {
-      "name": "ThinkFromHere-0.5.17-linux-amd64.deb",
-      "size": 302860220,
-      "browser_download_url": "https://github.com/DarrellDai/ThinkFromHere-Releases/releases/download/v0.5.17/ThinkFromHere-0.5.17-linux-amd64.deb"
+      "name": "ThinkFromHere-0.5.18-linux-amd64.deb",
+      "size": 302863400,
+      "browser_download_url": "https://github.com/DarrellDai/ThinkFromHere-Releases/releases/download/v0.5.18/ThinkFromHere-0.5.18-linux-amd64.deb"
     },
     {
-      "name": "ThinkFromHere-0.5.17-linux-amd64.deb.sha256",
+      "name": "ThinkFromHere-0.5.18-linux-amd64.deb.sha256",
       "size": 103,
-      "browser_download_url": "https://github.com/DarrellDai/ThinkFromHere-Releases/releases/download/v0.5.17/ThinkFromHere-0.5.17-linux-amd64.deb.sha256"
+      "browser_download_url": "https://github.com/DarrellDai/ThinkFromHere-Releases/releases/download/v0.5.18/ThinkFromHere-0.5.18-linux-amd64.deb.sha256"
     },
     {
-      "name": "ThinkFromHere-0.5.17-linux-arm64.deb",
-      "size": 297084356,
-      "browser_download_url": "https://github.com/DarrellDai/ThinkFromHere-Releases/releases/download/v0.5.17/ThinkFromHere-0.5.17-linux-arm64.deb"
+      "name": "ThinkFromHere-0.5.18-linux-arm64.deb",
+      "size": 297090860,
+      "browser_download_url": "https://github.com/DarrellDai/ThinkFromHere-Releases/releases/download/v0.5.18/ThinkFromHere-0.5.18-linux-arm64.deb"
     },
     {
-      "name": "ThinkFromHere-0.5.17-linux-arm64.deb.sha256",
+      "name": "ThinkFromHere-0.5.18-linux-arm64.deb.sha256",
       "size": 103,
-      "browser_download_url": "https://github.com/DarrellDai/ThinkFromHere-Releases/releases/download/v0.5.17/ThinkFromHere-0.5.17-linux-arm64.deb.sha256"
+      "browser_download_url": "https://github.com/DarrellDai/ThinkFromHere-Releases/releases/download/v0.5.18/ThinkFromHere-0.5.18-linux-arm64.deb.sha256"
     },
     {
-      "name": "ThinkFromHere-0.5.17-linux-arm64.tar.gz",
-      "size": 368997230,
-      "browser_download_url": "https://github.com/DarrellDai/ThinkFromHere-Releases/releases/download/v0.5.17/ThinkFromHere-0.5.17-linux-arm64.tar.gz"
+      "name": "ThinkFromHere-0.5.18-linux-arm64.tar.gz",
+      "size": 369003062,
+      "browser_download_url": "https://github.com/DarrellDai/ThinkFromHere-Releases/releases/download/v0.5.18/ThinkFromHere-0.5.18-linux-arm64.tar.gz"
     },
     {
-      "name": "ThinkFromHere-0.5.17-linux-arm64.tar.gz.sha256",
+      "name": "ThinkFromHere-0.5.18-linux-arm64.tar.gz.sha256",
       "size": 106,
-      "browser_download_url": "https://github.com/DarrellDai/ThinkFromHere-Releases/releases/download/v0.5.17/ThinkFromHere-0.5.17-linux-arm64.tar.gz.sha256"
+      "browser_download_url": "https://github.com/DarrellDai/ThinkFromHere-Releases/releases/download/v0.5.18/ThinkFromHere-0.5.18-linux-arm64.tar.gz.sha256"
     },
     {
-      "name": "ThinkFromHere-0.5.17-linux-x64.tar.gz",
-      "size": 369519344,
-      "browser_download_url": "https://github.com/DarrellDai/ThinkFromHere-Releases/releases/download/v0.5.17/ThinkFromHere-0.5.17-linux-x64.tar.gz"
+      "name": "ThinkFromHere-0.5.18-linux-x64.tar.gz",
+      "size": 369523222,
+      "browser_download_url": "https://github.com/DarrellDai/ThinkFromHere-Releases/releases/download/v0.5.18/ThinkFromHere-0.5.18-linux-x64.tar.gz"
     },
     {
-      "name": "ThinkFromHere-0.5.17-linux-x64.tar.gz.sha256",
+      "name": "ThinkFromHere-0.5.18-linux-x64.tar.gz.sha256",
       "size": 104,
-      "browser_download_url": "https://github.com/DarrellDai/ThinkFromHere-Releases/releases/download/v0.5.17/ThinkFromHere-0.5.17-linux-x64.tar.gz.sha256"
+      "browser_download_url": "https://github.com/DarrellDai/ThinkFromHere-Releases/releases/download/v0.5.18/ThinkFromHere-0.5.18-linux-x64.tar.gz.sha256"
     },
     {
-      "name": "ThinkFromHere-0.5.17-macos-arm64.dmg",
-      "size": 363235600,
-      "browser_download_url": "https://github.com/DarrellDai/ThinkFromHere-Releases/releases/download/v0.5.17/ThinkFromHere-0.5.17-macos-arm64.dmg"
+      "name": "ThinkFromHere-0.5.18-macos-arm64.dmg",
+      "size": 363219714,
+      "browser_download_url": "https://github.com/DarrellDai/ThinkFromHere-Releases/releases/download/v0.5.18/ThinkFromHere-0.5.18-macos-arm64.dmg"
     },
     {
-      "name": "ThinkFromHere-0.5.17-macos-arm64.dmg.sha256",
+      "name": "ThinkFromHere-0.5.18-macos-arm64.dmg.sha256",
       "size": 103,
-      "browser_download_url": "https://github.com/DarrellDai/ThinkFromHere-Releases/releases/download/v0.5.17/ThinkFromHere-0.5.17-macos-arm64.dmg.sha256"
+      "browser_download_url": "https://github.com/DarrellDai/ThinkFromHere-Releases/releases/download/v0.5.18/ThinkFromHere-0.5.18-macos-arm64.dmg.sha256"
     },
     {
-      "name": "ThinkFromHere-0.5.17-macos-x64.dmg",
-      "size": 366756183,
-      "browser_download_url": "https://github.com/DarrellDai/ThinkFromHere-Releases/releases/download/v0.5.17/ThinkFromHere-0.5.17-macos-x64.dmg"
+      "name": "ThinkFromHere-0.5.18-macos-x64.dmg",
+      "size": 366731840,
+      "browser_download_url": "https://github.com/DarrellDai/ThinkFromHere-Releases/releases/download/v0.5.18/ThinkFromHere-0.5.18-macos-x64.dmg"
     },
     {
-      "name": "ThinkFromHere-0.5.17-macos-x64.dmg.sha256",
+      "name": "ThinkFromHere-0.5.18-macos-x64.dmg.sha256",
       "size": 101,
-      "browser_download_url": "https://github.com/DarrellDai/ThinkFromHere-Releases/releases/download/v0.5.17/ThinkFromHere-0.5.17-macos-x64.dmg.sha256"
+      "browser_download_url": "https://github.com/DarrellDai/ThinkFromHere-Releases/releases/download/v0.5.18/ThinkFromHere-0.5.18-macos-x64.dmg.sha256"
     },
     {
-      "name": "ThinkFromHere-0.5.17-windows-x64.exe",
-      "size": 289334475,
-      "browser_download_url": "https://github.com/DarrellDai/ThinkFromHere-Releases/releases/download/v0.5.17/ThinkFromHere-0.5.17-windows-x64.exe"
+      "name": "ThinkFromHere-0.5.18-windows-x64.exe",
+      "size": 289338287,
+      "browser_download_url": "https://github.com/DarrellDai/ThinkFromHere-Releases/releases/download/v0.5.18/ThinkFromHere-0.5.18-windows-x64.exe"
     },
     {
-      "name": "ThinkFromHere-0.5.17-windows-x64.exe.sha256",
+      "name": "ThinkFromHere-0.5.18-windows-x64.exe.sha256",
       "size": 103,
-      "browser_download_url": "https://github.com/DarrellDai/ThinkFromHere-Releases/releases/download/v0.5.17/ThinkFromHere-0.5.17-windows-x64.exe.sha256"
+      "browser_download_url": "https://github.com/DarrellDai/ThinkFromHere-Releases/releases/download/v0.5.18/ThinkFromHere-0.5.18-windows-x64.exe.sha256"
     }
   ]
 }
