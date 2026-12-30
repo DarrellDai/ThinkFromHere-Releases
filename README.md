@@ -1,14 +1,15 @@
 # ThinkFromHere Downloads
 
-桌面版 **0.5.20** · Android **0.5.20 (527)** · iOS **0.5.20 模拟器包 (527)**
+桌面版 **0.5.23** · Android **0.5.23 (530)** · iOS **0.5.23 模拟器包 (530)**
 
-## 本次更新（0.5.20）
+## 本次更新（0.5.23）
 
-- 画布支持按分支折叠和整体拖动。选中回复中的文字后，可以复制、临时提问或添加评论。
-- 长对话先加载最近的内容，再按需读取更早的记录。Codex 执行记录支持分组查看、回看历史快照和导出图文。
-- 手机登录后优先打开最近的画布，分批加载历史并显示同步进度。修复画布写入失败时待删除卡片的状态处理。
-- 降低桌面端长任务和后台记忆归档的内存占用，减少 Linux 网络异常时的重复请求。
-- 改进桌面端本地历史备份。应用能在常见安装目录中找到 Git，备份失败时会指出出错步骤，并隐藏文件路径和内容。
+- 在运行中的 Codex 卡片按回车排队，消息和 Append 按钮会立即显示。可以在执行电脑确认前点 Append，确认后只追加一次。
+- 停止一张 Codex 卡片时，其他卡片可继续执行。合并连续出现的上下文压缩提示，改进重连和跨设备任务状态同步。
+- 临时旁聊可按问题跳转。回看旧问题时，新回答不会把阅读位置拉回底部。
+- 改进折叠分支的连线和布局，修复触屏滑动后侧栏按钮偶尔无法点击的问题。
+- 回答 Agent 提问时可以粘贴图片并保留草稿。Codex 回复中的文件引用以卡片显示。
+- 桌面端在删除画布前校验加密备份。删除请求写入同步队列失败时会恢复画布。
 
 ## 历史更新（0.5.12）
 
@@ -164,10 +165,10 @@
 
 ## 下载与升级
 
-[打开下载页](https://www.thinkfromhere.ai/downloads/) · [v0.5.20 发布页](https://github.com/DarrellDai/ThinkFromHere-Releases/releases/tag/v0.5.20)
+[打开下载页](https://www.thinkfromhere.ai/downloads/) · [v0.5.23 发布页](https://github.com/DarrellDai/ThinkFromHere-Releases/releases/tag/v0.5.23)
 
 - Windows x64、macOS Intel / Apple Silicon、Linux x64 / ARM64、Android：下载对应安装包及同名 SHA-256 校验文件。
-- Android 使用固定 Release 签名和 versionCode 527，可覆盖升级同签名正式版；开发版独立安装。
+- Android 使用固定 Release 签名和 versionCode 530，可覆盖升级同签名正式版；开发版独立安装。
 - iOS ZIP 仅用于 macOS 的 iOS Simulator，不能安装到 iPhone 或 iPad 真机。
 
 ## 上次更新（Desktop 0.1.52 / Mobile 0.1.44）
