@@ -1,15 +1,14 @@
 # ThinkFromHere Downloads
 
-桌面版 **0.5.23** · Android **0.5.23 (530)** · iOS **0.5.23 模拟器包 (530)**
+桌面版 **0.5.25** · Android **0.5.25 (532)** · iOS **0.5.25 模拟器包 (532)**
 
-## 本次更新（0.5.23）
+## 本次更新（0.5.25）
 
-- 在运行中的 Codex 卡片按回车排队，消息和 Append 按钮会立即显示。可以在执行电脑确认前点 Append，确认后只追加一次。
-- 停止一张 Codex 卡片时，其他卡片可继续执行。合并连续出现的上下文压缩提示，改进重连和跨设备任务状态同步。
-- 临时旁聊可按问题跳转。回看旧问题时，新回答不会把阅读位置拉回底部。
-- 改进折叠分支的连线和布局，修复触屏滑动后侧栏按钮偶尔无法点击的问题。
-- 回答 Agent 提问时可以粘贴图片并保留草稿。Codex 回复中的文件引用以卡片显示。
-- 桌面端在删除画布前校验加密备份。删除请求写入同步队列失败时会恢复画布。
+- 卡片详情默认把同一条 Agent 回复中的自动上下文压缩提示折叠为一行，显示压缩次数。点击箭头可展开或收起，手动执行的 /compact 仍单独显示。
+- 修复桌面端偶尔只听到铃声却看不到提醒的问题。前台在横幅显示后播放提示音，后台等待系统确认通知已显示。
+- 点击回复通知时优先加载对应卡片的完整回复，加载期间保留未读状态。点击待答通知时直接获取对应的问题，避免旧的后台查询覆盖表单。
+- 远程上传附件期间，可以继续追加消息或将后续消息排队。
+- 改进 Codex 对多组选择题的识别，保留与选项写在同一行的说明，避免把文末建议混入问题。
 
 ## 历史更新（0.5.12）
 
@@ -165,10 +164,10 @@
 
 ## 下载与升级
 
-[打开下载页](https://www.thinkfromhere.ai/downloads/) · [v0.5.23 发布页](https://github.com/DarrellDai/ThinkFromHere-Releases/releases/tag/v0.5.23)
+[打开下载页](https://www.thinkfromhere.ai/downloads/) · [v0.5.25 发布页](https://github.com/DarrellDai/ThinkFromHere-Releases/releases/tag/v0.5.25)
 
 - Windows x64、macOS Intel / Apple Silicon、Linux x64 / ARM64、Android：下载对应安装包及同名 SHA-256 校验文件。
-- Android 使用固定 Release 签名和 versionCode 530，可覆盖升级同签名正式版；开发版独立安装。
+- Android 使用固定 Release 签名和 versionCode 532，可覆盖升级同签名正式版；开发版独立安装。
 - iOS ZIP 仅用于 macOS 的 iOS Simulator，不能安装到 iPhone 或 iPad 真机。
 
 ## 上次更新（Desktop 0.1.52 / Mobile 0.1.44）
